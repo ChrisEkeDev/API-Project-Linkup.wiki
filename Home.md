@@ -2,7 +2,11 @@
 
 ```js
 store = {
-  session: {},
+  session: {
+    user: {
+      userData
+    }
+  },
   groups: {
     allGroups: {
       [groupId]: {
